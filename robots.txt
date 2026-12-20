@@ -1,0 +1,2 @@
+User-agent: *
+Disallow: /veyra-archives/silent-record/

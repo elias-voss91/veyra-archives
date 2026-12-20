@@ -1,0 +1,15 @@
+VEYRA SECURITY RECORD
+----------------------
+
+Record ID: 7719
+Location: Northern Entrance
+Operator: EV-09
+
+The patrol system stored the next
+route segment as a numerical representation.
+
+Recovered payload:
+
+377234316c245f
+
+Archive status: REMOVED
