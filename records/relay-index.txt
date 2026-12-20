@@ -1,0 +1,11 @@
+RELAY ARCHIVE
+----------------------
+
+Transmission ID: 04-19-77
+Operator: EV-09
+Status: Recovered
+
+Payload:
+UlpDVEZ7c2g0ZDB3Xw==
+
+Record status: Encoded

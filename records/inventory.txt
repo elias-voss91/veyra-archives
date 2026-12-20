@@ -1,0 +1,9 @@
+STATION INVENTORY
+-----------------
+
+Radio: 04
+Battery: 77
+Storage: 19
+Condition: Degraded
+
+No transmission payload recorded.
